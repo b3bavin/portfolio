@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X } from "lucide-react";
+import { Download, Menu, X } from "lucide-react";
 import { ThemeToggle } from "./theme-toggle";
 
 const links = [
@@ -10,7 +10,7 @@ const links = [
   { href: "#projects", label: "Projects" },
   { href: "#blog", label: "Blog" },
   { href: "#certifications", label: "Certs" },
-  { href: "#codolio", label: "Codolio" },
+  { href: "#coding-profiles", label: "Coding Profiles" },
   { href: "#experience", label: "Experience" },
   { href: "#contact", label: "Contact" },
 ];
@@ -59,11 +59,23 @@ export function Nav() {
       </nav>
 
       <div className="flex items-center gap-2">
+        <a
+          href="/bavin-resume.doc"
+          download
+          title="Download resume"
+          className="inline-flex items-center gap-1.5 rounded-full px-3 py-2 text-xs font-semibold text-primary-foreground shadow-glow sm:px-4 sm:text-sm"
+          style={{ background: "var(--gradient-primary)" }}
+        >
+          <Download className="h-3.5 w-3.5" />
+          Resume
+        </a>
         <ThemeToggle />
         <button
           onClick={() => setOpen(!open)}
           className="glass flex h-10 w-10 items-center justify-center rounded-full lg:hidden"
-          aria-label="Menu"
+          aria-label={open ? "Close menu" : "Open menu"}
+          aria-expanded={open}
+          aria-controls="mobile-navigation"
         >
           {open ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
         </button>
@@ -72,6 +84,7 @@ export function Nav() {
       <AnimatePresence>
         {open && (
           <motion.div
+            id="mobile-navigation"
             initial={{ opacity: 0, y: -10 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}

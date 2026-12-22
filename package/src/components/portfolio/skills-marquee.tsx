@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 
-type Skill = { name: string; slug: string; color?: string };
+type Skill = { name: string; slug: string; color?: string; mark?: string };
 
 const programmingLanguages: Skill[] = [
   { name: "Java", slug: "openjdk", color: "ED8B00" },
@@ -26,20 +26,20 @@ const databasesCloud: Skill[] = [
   { name: "MongoDB", slug: "mongodb", color: "47A248" },
   { name: "Firebase", slug: "firebase", color: "DD2C00" },
   { name: "PostgreSQL", slug: "postgresql", color: "4169E1" },
-  { name: "Azure", slug: "microsoftazure", color: "0078D4" },
+  { name: "Azure", slug: "microsoftazure", color: "0078D4", mark: "Az" },
 ];
 
 const aiTools: Skill[] = [
-  { name: "ChatGPT", slug: "openai" },
+  { name: "ChatGPT", slug: "openai", mark: "AI" },
   { name: "Gemini", slug: "googlegemini", color: "8E75B2" },
   { name: "Claude", slug: "anthropic" },
   { name: "GitHub Copilot", slug: "githubcopilot" },
   { name: "Cursor", slug: "cursor" },
   { name: "Claude Code", slug: "anthropic" },
-  { name: "OpenAI Codex", slug: "openai" },
-  { name: "Lovable", slug: "lovable" },
+  { name: "OpenAI Codex", slug: "openai", mark: "AI" },
+  { name: "Lovable", slug: "lovable", mark: "Lo" },
   { name: "v0", slug: "vercel" },
-  { name: "Canva AI", slug: "canva" },
+  { name: "Canva AI", slug: "canva", mark: "Ca" },
   { name: "Figma AI", slug: "figma" },
 ];
 
@@ -48,7 +48,7 @@ const developerTools: Skill[] = [
   { name: "GitHub", slug: "github" },
   { name: "Postman", slug: "postman", color: "FF6C37" },
   { name: "IntelliJ IDEA", slug: "intellijidea", color: "000000" },
-  { name: "VS Code", slug: "visualstudiocode", color: "007ACC" },
+  { name: "VS Code", slug: "visualstudiocode", color: "007ACC", mark: "VS" },
   { name: "Docker", slug: "docker", color: "2496ED" },
   { name: "Vercel", slug: "vercel" },
 ];
@@ -72,15 +72,25 @@ function Row({ items, reverse = false }: { items: Skill[]; reverse?: boolean }) 
             whileHover={{ scale: 1.12, y: -6, rotate: [-1, 2, -1] }}
             className="skills-item glass flex min-w-[9rem] items-center gap-3 rounded-2xl px-5 py-3 text-sm font-medium"
           >
-            <img
-              src={logoUrl(s)}
-              alt=""
-              width={22}
-              height={22}
-              loading="lazy"
-              className="h-6 w-6 shrink-0"
-              onError={(e) => (e.currentTarget.style.display = "none")}
-            />
+            {s.mark ? (
+              <span
+                aria-hidden="true"
+                className="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-secondary text-[9px] font-bold"
+                style={{ color: s.color ? `#${s.color}` : undefined }}
+              >
+                {s.mark}
+              </span>
+            ) : (
+              <img
+                src={logoUrl(s)}
+                alt=""
+                width={22}
+                height={22}
+                loading="lazy"
+                className="h-6 w-6 shrink-0"
+                onError={(e) => (e.currentTarget.style.display = "none")}
+              />
+            )}
             <span>{s.name}</span>
           </motion.div>
         ))}

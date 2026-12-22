@@ -22,6 +22,7 @@ export const projects: Project[] = [
       "A rental marketplace for discovering available items and managing listings, rental requests, and payments. The React frontend connects to a Spring Boot REST API backed by MySQL, with authentication and renter, owner, and admin workflows.",
     image: rentMyThingsThumbnail,
     tags: ["Java", "Spring Boot", "React", "MySQL", "REST API", "JWT", "Razorpay"],
+    live: "https://rent-my-things.vercel.app/",
     repo: "https://github.com/b3bavin/RentMyThings",
     emoji: "🛍️",
     gradient: "linear-gradient(135deg,#f97316,#c2410c)",

@@ -1,0 +1,211 @@
+{
+  "planHash": "2a64e05c08d8d12908789852fbce57a6b09524ccd09cfaf8a747bbd91f536571",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-12-22T06:27:12.8952604Z",
+  "retryCount": 3,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 0,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will error in a future major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\nnpm notice run test\r\nnpm notice run vitest run\r\n\u001B[33mThe plugin \u0022vite-tsconfig-paths\u0022 is detected. Vite now supports tsconfig paths resolution natively via the \u001B[1mresolve.tsconfigPaths\u001B[22m option. You can remove the plugin and set \u001B[1mresolve.tsconfigPaths: true\u001B[22m in your Vite config instead.\u001B[39m\r\n\r\n RUN  v5.1.2 C:/Users/bavin/Downloads/bavinbala-portfolio-clean-local/package\r\n\r\n\r\n Test Files  1 passed (1)\r\n      Tests  4 passed (4)\r\n   Start at  11:56:10\r\n   Duration  1.11s (import 48%, transform 22%, tests 19%, worker 10%, environment 1%)\r\n\r\n",
+        "durationMs": 15331,
+        "testResults": {
+          "testFramework": "vitest",
+          "runnerDetectedFrom": "package_json",
+          "testsTotal": 4,
+          "testsPassed": 4,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": false
+        }
+      },
+      {
+        "name": "typecheck",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm notice run npx\r\nnpm notice run ^\u0022tsc^\u0022 --noEmit\r\n",
+        "durationMs": 21590
+      },
+      {
+        "name": "production-build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will error in a future major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\nnpm notice run build\r\nnpm notice run vite build\r\n\u001B[33mThe plugin \u0022vite-tsconfig-paths\u0022 is detected. Vite now supports tsconfig paths resolution natively via the \u001B[1mresolve.tsconfigPaths\u001B[22m option. You can remove the plugin and set \u001B[1mresolve.tsconfigPaths: true\u001B[22m in your Vite config instead.\u001B[39m\r\n\u001B[33mThe plugin \u0022vite-tsconfig-paths\u0022 is detected. Vite now supports tsconfig paths resolution natively via the \u001B[1mresolve.tsconfigPaths\u001B[22m option. You can remove the plugin and set \u001B[1mresolve.tsconfigPaths: true\u001B[22m in your Vite config instead.\u001B[39m\r\n\u001B[33mThe plugin \u0022vite-tsconfig-paths\u0022 is detected. Vite now supports tsconfig paths resolution natively via the \u001B[1mresolve.tsconfigPaths\u001B[22m option. You can remove the plugin and set \u001B[1mresolve.tsconfigPaths: true\u001B[22m in your Vite config instead.\u001B[39m\r\n\u001B[36mvite v8.4.5 \u001B[32mbuilding client environment for production...\u001B[36m\u001B[39m\r\ntransforming...\r\n\u2713 2318 modules transformed.\r\nrendering chunks...\r\ncomputing gzip size...\r\ndist/client/assets/bavin-portrait-CdZ9Ki1e.jpeg   23.52 kB\r\ndist/client/assets/styles-CEJ28n6R.css            93.33 kB \u2502 gzip:  16.19 kB\r\ndist/client/assets/routes-JdrnIQyT.js            202.89 kB \u2502 gzip:  67.61 kB\r\ndist/client/assets/index-DS3gKras.js             379.85 kB \u2502 gzip: 121.35 kB\r\n\r\n\u001B[32m\u2713 built in 3.45s\u001B[39m\r\n\u001B[36mvite v8.4.5 \u001B[32mbuilding ssr environment for production...\u001B[36m\u001B[39m\r\ntransforming...\r\n\u2713 71 modules transformed.\r\nrendering chunks...\r\ncomputing gzip size...\r\ndist/server/assets/empty-plugin-adapters-CeyhLWeJ.js        0.20 kB \u2502 gzip:  0.14 kB\r\ndist/server/assets/_tanstack-start-manifest_v-CKgYbrak.js   0.56 kB \u2502 gzip:  0.30 kB\r\ndist/server/assets/start-DtXQBgSt.js                        1.38 kB \u2502 gzip:  0.64 kB\r\ndist/server/server.js                                       3.36 kB \u2502 gzip:  1.45 kB\r\ndist/server/assets/router-BWqG642f.js                      10.05 kB \u2502 gzip:  2.89 kB\r\ndist/server/assets/server-BDkls-yL.js                      69.23 kB \u2502 gzip: 17.74 kB\r\ndist/server/assets/routes-DG_Vq3O2.js                      78.15 kB \u2502 gzip: 21.10 kB\r\n\r\n\u001B[32m\u2713 built in 846ms\u001B[39m\r\n",
+        "durationMs": 9480
+      },
+      {
+        "name": "lint",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": false,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 1,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will error in a future major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\nnpm notice run lint\r\nnpm notice run eslint .\r\n\r\nC:\\Users\\bavin\\Downloads\\bavinbala-portfolio-clean-local\\package\\src\\components\\portfolio\\counter.tsx\r\n  4:26  error  Replace \u0060\u00B7to,\u00B7suffix\u00B7=\u00B7\u0022\u0022,\u00B7label\u00B7}:\u00B7{\u00B7to:\u00B7number;\u00B7suffix?:\u00B7string;\u00B7label:\u00B7string\u00B7\u0060 with \u0060\u23CE\u00B7\u00B7to,\u23CE\u00B7\u00B7suffix\u00B7=\u00B7\u0022\u0022,\u23CE\u00B7\u00B7label,\u23CE}:\u00B7{\u23CE\u00B7\u00B7to:\u00B7number;\u23CE\u00B7\u00B7suffix?:\u00B7string;\u23CE\u00B7\u00B7label:\u00B7string;\u23CE\u0060  prettier/prettier\r\n\r\nC:\\Users\\bavin\\Downloads\\bavinbala-portfolio-clean-local\\package\\src\\components\\portfolio\\hero-3d.tsx\r\n  74:25  error  Replace \u0060\u23CE\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7attach=\u0022attributes-position\u0022\u23CE\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7args={[positions,\u00B73]}\u23CE\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u0060 with \u0060\u00B7attach=\u0022attributes-position\u0022\u00B7args={[positions,\u00B73]}\u0060                                                                                                prettier/prettier\r\n  79:22  error  Replace \u0060\u23CE\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7size={0.04}\u23CE\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7color=\u0022#ff4444\u0022\u23CE\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7transparent\u23CE\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7opacity={0.6}\u23CE\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7sizeAttenuation\u23CE\u00B7\u00B7\u00B7\u00B7\u00B7\u0060 with \u0060\u00B7size={0.04}\u00B7color=\u0022#ff4444\u0022\u00B7transparent\u00B7opacity={0.6}\u00B7sizeAttenuation\u0060                                        prettier/prettier\r\n  93:15  error  Replace \u0060window.WebGLRenderingContext\u00B7\u0026\u0026\u00B7(canvas.getContext(\u0022webgl\u0022)\u00B7||\u00B7canvas.getContext(\u0022experimental-webgl\u0022))\u0060 with \u0060\u23CE\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7window.WebGLRenderingContext\u00B7\u0026\u0026\u23CE\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7(canvas.getContext(\u0022webgl\u0022)\u00B7||\u00B7canvas.getContext(\u0022experimental-webgl\u0022))\u23CE\u00B7\u00B7\u00B7\u00B7\u0060  prettier/prettier\r\n\r\nC:\\Users\\bavin\\Downloads\\bavinbala-portfolio-clean-local\\package\\src\\components\\portfolio\\loading-screen.tsx\r\n  32:29  error  Replace \u0060\u00B7boxShadow:\u00B7[\u00220\u00B70\u00B70\u00B70\u00B7rgba(120,120,255,0.4)\u0022,\u00B7\u00220\u00B70\u00B70\u00B730px\u00B7rgba(120,120,255,0)\u0022]\u0060 with \u0060\u23CE\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7boxShadow:\u00B7[\u00220\u00B70\u00B70\u00B70\u00B7rgba(120,120,255,0.4)\u0022,\u00B7\u00220\u00B70\u00B70\u00B730px\u00B7rgba(120,120,255,0)\u0022],\u23CE\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u0060  prettier/prettier\r\n  44:85  error  Replace \u0060Loading\u00B7Portfolio\u0060 with \u0060\u23CE\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7Loading\u00B7Portfolio\u23CE\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u0060                                                                                                                                         prettier/prettier\r\n\r\nC:\\Users\\bavin\\Downloads\\bavinbala-portfolio-clean-local\\package\\src\\components\\portfolio\\nav.tsx\r\n  46:75  error  Replace \u0060bavin\u003Cspan\u00B7className=\u0022text-gradient\u0022\u003Ebala\u003C/span\u003E\u0060 with \u0060\u23CE\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7bavin\u003Cspan\u00B7className=\u0022text-gradient\u0022\u003Ebala\u003C/span\u003E\u23CE\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u00B7\u0060  prettier/prettier\r\n\r\nC:\\Users\\bavin\\Downloads\\bavinbala-portfolio-clean-local\\package\\src\\components\\portfolio\\sections.tsx\r\n    5:10   error  Replace \u0060\u00B7Linkedin,\u00B7Mail,\u00B7ExternalLink,\u00B7GraduationCap,\u00B7MapPin,\u0060 with \u0060\u23CE\u00B7\u00B7Linkedin,\u23CE\u00B7\u00B7Mail,\u23CE\u00B7\u00B7ExternalLink,\u23CE\u00B7\u00B7GraduationCap,\u23CE\u00B7\u00B7MapPin,\u23CE\u00B7\u0060                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     prettier/prettier\r\n    6:9    error  Replace \u0060\u00B7Briefcase,\u00B7Send,\u00B7CheckCircle2,\u00B7Trophy,\u00B7X,\u00B7Play,\u00B7BookOpen,\u0060 with \u0060\u23CE\u00B7\u00B7Briefcase,\u23CE\u00B7\u00B7Send,\u23CE\u00B7\u00B7CheckCircle2,\u23CE\u00B7\u00B7Trophy,\u23CE\u00B7\u00B7X,\u23CE\u00B7\u00B7Play,\u23CE\u00B7\u00B7BookOpen,\u23CE\u00B7\u0060                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       prettier/prettier\r\n    7:16   error  Replace \u0060\u00B7ChevronLeft,\u00B7ChevronRight,\u00B7Heart,\u00B7Sparkles,\u0060 with \u0060\u23CE\u00B7\u00B7ChevronLeft,\u23CE\u00B7\u00B7ChevronRight,\u23CE\u00B7\u00B7Heart,\u23CE\u00B7\u00B7Sparkles,\u23CE\u00B7\u0060                                                                                                                                                                                            \n\u2026[truncated]",
+        "durationMs": 15422
+      },
+      {
+        "name": "home-route-serves",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022en\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/src/assets/bavin-portrait.jpeg\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/src/assets/rent-my-things.png\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/src/styles.css\u0022 data-precedence=\u0022default\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022https://fonts.googleapis.com/css2?family=Bricolage\u002BGrotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800\u0026amp;family=Space\u002BGrotesk:wght@400;500;600;700\u0026amp;family=Instrument\u002BSerif:ital@0;1\u0026amp;family=JetBrains\u002BMono:wght@400;600\u0026amp;display=swap\u0022 data-precedence=\u0022default\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/@tanstack-start/styles.css?routes=__root__%2C%2F\u0022 data-tanstack-router-dev-styles=\u0022true\u0022 data-precedence=\u0022default\u0022/\u003E\u003Ctitle\u003EBavinbala B \u2014 Full Stack Developer \u0026amp; CSE Student\u003C/title\u003E\u003Cmeta name=\u0022author\u0022 content=\u0022Bavinbala B\u0022/\u003E\u003Cmeta name=\u0022theme-color\u0022 content=\u0022#0a0000\u0022/\u003E\u003Cmeta property=\u0022og:site_name\u0022 content=\u0022Bavinbala B\u0022/\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022Portfolio of Bavinbala B, Full Stack Developer and 3rd-year B.E. CSE student at PSVPEC Chennai. Projects, skills, certifications and contact.\u0022/\u003E\u003Cmeta property=\u0022og:title\u0022 content=\u0022Bavinbala B \u2014 Full Stack Developer\u0022/\u003E\u003Cmeta property=\u0022og:description\u0022 content=\u0022Full Stack Developer \u0026amp; CSE student at PSVPEC, Chennai. Building elegant, performant web experiences.\u0022/\u003E\u003Cmeta property=\u0022og:type\u0022 content=\u0022profile\u0022/\u003E\u003Cmeta property=\u0022og:url\u0022 content=\u0022/\u0022/\u003E\u003Cmeta property=\u0022og:locale\u0022 content=\u0022en_US\u0022/\u003E\u003Cmeta property=\u0022profile:first_name\u0022 content=\u0022Bavinbala\u0022/\u003E\u003Cmeta property=\u0022profile:last_name\u0022 content=\u0022B\u0022/\u003E\u003Cmeta name=\u0022twitter:card\u0022 content=\u0022summary_large_image\u0022/\u003E\u003Cmeta name=\u0022twitter:title\u0022 content=\u0022Bavinbala B \u2014 Full Stack Developer\u0022/\u003E\u003Cmeta name=\u0022twitter:description\u0022 content=\u0022Full Stack Developer \u0026amp; CSE student at PSVPEC, Chennai. Projects, skills, certifications.\u0022/\u003E\u003Cmeta name=\u0022twitter:creator\u0022 content=\u0022@bavinbala\u0022/\u003E\u003Cmeta name=\u0022keywords\u0022 content=\u0022Bavinbala B, Full Stack Developer, React, TypeScript, Python, Portfolio, PSVPEC, Chennai, CSE Student, Web Developer\u0022/\u003E\u003Cmeta name=\u0022robots\u0022 content=\u0022index, follow\u0022/\u003E\u003Clink rel=\u0022modulepreload\u0022 href=\u0022/@id/virtual:tanstack-start-dev-client-entry\u0022/\u003E\u003Clink rel=\u0022icon\u0022 href=\u0022/favicon.ico\u0022 type=\u0022image/x-icon\u0022/\u003E\u003Clink rel=\u0022preconnect\u0022 href=\u0022https://fonts.googleapis.com\u0022/\u003E\u003Clink rel=\u0022preconnect\u0022 href=\u0022https://fonts.gstatic.com\u0022 crossorigin=\u0022anonymous\u0022/\u003E\u003Clink rel=\u0022canonical\u0022 href=\u0022/\u0022/\u003E\u003Cscript type=\u0022application/ld\u002Bjson\u0022\u003E{\u0022@context\u0022:\u0022https://schema.org\u0022,\u0022@type\u0022:\u0022Person\u0022,\u0022name\u0022:\u0022Bavinbala B\u0022,\u0022jobTitle\u0022:\u0022Full Stack Developer\u0022,\u0022description\u0022:\u0022Full Stack Developer and 3rd-year B.E. CSE student at PSVPEC, Chennai.\u0022,\u0022alumniOf\u0022:{\u0022@type\u0022:\u0022CollegeOrUniversity\u0022,\u0022name\u0022:\u0022Prince Shri Venkateshwara Padmavathy Engineering College\u0022},\u0022address\u0022:{\u0022@type\u0022:\u0022PostalAddress\u0022,\u0022addressLocality\u0022:\u0022Chennai\u0022,\u0022addressRegion\u0022:\u0022Tamil Nadu\u0022,\u0022addressCountry\u0022:\u0022IN\u0022},\u0022knowsAbout\u0022:[\u0022Full Stack Development\u0022,\u0022React\u0022,\u0022TypeScript\u0022,\u0022Python\u0022,\u0022Data Structures\u0022,\u0022Algorithms\u0022,\u0022Cloud Computing\u0022],\u0022sameAs\u0022:[\u0022https://github.com/b3bavin\u0022,\u0022https://www.linkedin.com/in/bavinbala-b-a31418330\u0022,\u0022https://codolio.com/\u0022],\u0022hasCredential\u0022:{\u0022@type\u0022:\u0022EducationalOccupationalCredential\u0022,\u0022name\u0022:\u0022Microsoft Azure Fundamentals (AZ-900)\u0022,\u0022credentialCategory\u0022:\u0022certification\u0022,\u0022recognizedBy\u0022:{\u0022@type\u0022:\u0022Organization\u0022,\u0022name\u0022:\u0022Microsoft\u0022}}}\u003C/script\u003E\u003Cscript type=\u0022application/ld\u002Bjson\u0022\u003E{\u0022@context\u0022:\u0022https://schema.org\u0022,\u0022@type\u0022:\u0022WebSite\u0022,\u0022name\u0022:\u0022Bavinbala B \u2014 Portfolio\u0022,\u0022url\u0022:\u0022/\u0022,\u0022author\u0022:{\u0022@type\u0022:\u0022Person\u0022,\u0022name\u0022:\u0022Bavinbala B\u0022}}\u003C/script\u003E\u003Cscript type=\u0022application/ld\u002Bjson\u0022\u003E{\u0022@context\u0022:\u0022https://schema.org\u0022,\u0022@type\u0022:\u0022ItemList\u0022,\u0022name\u0022:\u0022Projects\u0022,\u0022itemListElement\u0022:[{\u0022@type\u0022:\u0022ListItem\u0022,\u0022position\u0022:1,\u0022item\u0022:{\u0022@type\u0022:\u0022SoftwareApplication\u0022,\u0022name\u0022:\u0022Expense Tracker\u0022,\u0022applicationCategory\u0022:\u0022FinanceApplication\u0022,\u0022operatingSystem\u0022:\u0022Windows, macOS, Linux\u0022,\u0022description\u0022:\u0022Desktop expense-tracking application with data visualization and analytics.\u0022,\u0022programmingLanguage\u0022:[\u0022Python\u0022]}}]}\u003C/script\u003E\u003Cscript type=\u0022application/ld\u002Bjson\u0022\u003E{\u0022@context\u0022:\u0022https://schema.org\u0022,\u0022@type\u0022:\u0022BreadcrumbList\u0022,\u0022itemLis\n\u2026[truncated]",
+        "durationMs": 15131
+      }
+    ],
+    "executions": [
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "test"
+        ],
+        "cwd": "C:\\Users\\bavin\\Downloads\\bavinbala-portfolio-clean-local\\package",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v24.20.0",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "12.2.3",
+        "cleanup": {
+          "RootProcessId": 22368,
+          "Completed": true,
+          "ProcessesObserved": 9,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "typecheck",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npx.CMD",
+        "args": [
+          "tsc",
+          "--noEmit"
+        ],
+        "cwd": "C:\\Users\\bavin\\Downloads\\bavinbala-portfolio-clean-local\\package",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": null,
+        "nodeVersion": null,
+        "packageManager": null,
+        "packageManagerExecutable": null,
+        "packageManagerVersion": null,
+        "cleanup": {
+          "RootProcessId": 20544,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "production-build",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "C:\\Users\\bavin\\Downloads\\bavinbala-portfolio-clean-local\\package",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v24.20.0",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "12.2.3",
+        "cleanup": {
+          "RootProcessId": 4984,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "lint",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "lint"
+        ],
+        "cwd": "C:\\Users\\bavin\\Downloads\\bavinbala-portfolio-clean-local\\package",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v24.20.0",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "12.2.3",
+        "cleanup": {
+          "RootProcessId": 15776,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "home-route-serves",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "dev",
+          "--",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "4174",
+          "--strictPort"
+        ],
+        "cwd": "C:\\Users\\bavin\\Downloads\\bavinbala-portfolio-clean-local\\package",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v24.20.0",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "12.2.3",
+        "cleanup": {
+          "RootProcessId": 2824,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 5,
+          "Failure": null
+        }
+      }
+    ]
+  }
+}

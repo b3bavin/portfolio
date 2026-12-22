@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
-import { ArrowRight, Download } from "lucide-react";
-import heroPortrait from "@/assets/bavin-portrait.jpeg";
+import { ArrowRight } from "lucide-react";
+import heroPortrait from "@/assets/bavin-professional.png";
 
 export function Hero() {
   return (
@@ -62,28 +62,30 @@ export function Hero() {
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.6 }}
-            className="mt-9 flex flex-wrap items-center justify-center gap-3 lg:justify-start"
+            className="mt-8"
           >
-            <motion.a
-              whileHover={{ scale: 1.04, y: -3 }}
-              whileTap={{ scale: 0.97 }}
-              href="#projects"
-              className="group inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-glow"
-              style={{ background: "var(--gradient-primary)" }}
-            >
-              Explore my work
-              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-            </motion.a>
-            <motion.a
-              whileHover={{ scale: 1.04, y: -3 }}
-              whileTap={{ scale: 0.97 }}
-              href="/resume.pdf"
-              download
-              className="glass inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold"
-            >
-              <Download className="h-4 w-4" />
-              Download Resume
-            </motion.a>
+            <p className="mb-3 text-sm font-semibold text-foreground/90">Have a project in mind?</p>
+            <div className="flex flex-wrap items-center justify-center gap-3 lg:justify-start">
+              <motion.a
+                whileHover={{ scale: 1.04, y: -3 }}
+                whileTap={{ scale: 0.97 }}
+                href="#contact"
+                className="inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-glow"
+                style={{ background: "var(--gradient-primary)" }}
+              >
+                Let&apos;s discuss it
+                <ArrowRight className="h-4 w-4" />
+              </motion.a>
+              <motion.a
+                whileHover={{ scale: 1.04, y: -3 }}
+                whileTap={{ scale: 0.97 }}
+                href="#projects"
+                className="group glass inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold"
+              >
+                Explore my work
+                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+              </motion.a>
+            </div>
           </motion.div>
         </div>
 
