@@ -3,11 +3,11 @@ import { Moon, Sun } from "lucide-react";
 import { motion } from "framer-motion";
 
 export function ThemeToggle() {
-  const [light, setLight] = useState(false);
+  const [light, setLight] = useState(true);
 
   useEffect(() => {
     const saved = typeof window !== "undefined" ? localStorage.getItem("theme") : null;
-    const isLight = saved === "light";
+    const isLight = saved !== "dark";
     setLight(isLight);
     document.documentElement.classList.toggle("light", isLight);
   }, []);
