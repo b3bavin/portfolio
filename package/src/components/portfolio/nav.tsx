@@ -11,7 +11,7 @@ const links = [
   { href: "#projects", label: "Projects" },
   { href: "#blog", label: "Blog" },
   { href: "#certifications", label: "Certs" },
-  { href: "#coding-profiles", label: "Coding Profiles" },
+  { href: "#coding-profiles", label: "Coding" },
   { href: "#experience", label: "Experience" },
   { href: "#contact", label: "Contact" },
 ];
@@ -19,89 +19,107 @@ const links = [
 export function Nav() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const [active, setActive] = useState("#home");
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 20);
+    const onScroll = () => setScrolled(window.scrollY > 24);
     onScroll();
-    window.addEventListener("scroll", onScroll);
-    return () => window.removeEventListener("scroll", onScroll);
+    window.addEventListener("scroll", onScroll, { passive: true });
+
+    const sections = links
+      .map(({ href }) => document.querySelector<HTMLElement>(href))
+      .filter((section): section is HTMLElement => section !== null);
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+        if (visible) setActive(`#${visible.target.id}`);
+      },
+      { rootMargin: "-25% 0px -55% 0px", threshold: [0, 0.1, 0.4, 0.7] },
+    );
+    sections.forEach((section) => observer.observe(section));
+
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      observer.disconnect();
+    };
   }, []);
 
   return (
     <motion.header
-      initial={{ y: -80, opacity: 0 }}
+      initial={{ y: -70, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
-      transition={{ duration: 0.6, ease: "easeOut" }}
-      className={`fixed inset-x-0 top-4 z-50 mx-auto flex max-w-6xl items-center justify-between rounded-full px-4 py-2.5 transition-all sm:px-6 ${
-        scrolled ? "glass-strong shadow-elevate" : "glass"
-      }`}
+      transition={{ duration: 0.55, ease: "easeOut" }}
+      className={`site-nav ${scrolled ? "site-nav--scrolled" : ""}`}
     >
-      <a href="#home" className="flex items-center gap-2 pl-2">
-        <motion.span
-          whileHover={{ rotate: 12, scale: 1.1 }}
-          className="flex h-8 w-8 items-center justify-center rounded-full text-sm font-bold text-primary-foreground shadow-glow"
-          style={{ background: "var(--gradient-primary)" }}
-        >
-          B
-        </motion.span>
-        <span className="font-display text-base font-bold tracking-tight">bavin<span className="text-gradient">bala</span></span>
+      <a href="#home" className="site-brand" aria-label="Bavinbala, home">
+        <span className="site-brand-mark">
+          B<span>Λ</span>
+        </span>
+        <span className="site-brand-name">
+          BAVIN<span>BALA</span>
+        </span>
       </a>
 
-      <nav className="hidden items-center gap-0.5 lg:flex">
-        {links.map((l) => (
+      <nav className="desktop-nav" aria-label="Main navigation">
+        {links.map(({ href, label }) => (
           <a
-            key={l.href}
-            href={l.href}
-            className="rounded-full px-3 py-1.5 text-sm text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
+            key={href}
+            href={href}
+            onClick={() => setActive(href)}
+            aria-current={active === href ? "location" : undefined}
+            className={active === href ? "nav-link nav-link--active" : "nav-link"}
           >
-            {l.label}
+            {label}
           </a>
         ))}
       </nav>
 
-      <div className="flex items-center gap-2">
-        <a
-          href="/bavin-resume.doc"
-          download
-          title="Download resume"
-          className="inline-flex items-center gap-1.5 rounded-full px-3 py-2 text-xs font-semibold text-primary-foreground shadow-glow sm:px-4 sm:text-sm"
-          style={{ background: "var(--gradient-primary)" }}
-        >
-          <Download className="h-3.5 w-3.5" />
-          Resume
+      <div className="nav-actions">
+        <a href="/bavin-resume.doc" download className="nav-resume">
+          <Download className="h-4 w-4" />
+          <span>Resume</span>
         </a>
         <ThemeToggle />
         <button
-          onClick={() => setOpen(!open)}
-          className="glass flex h-10 w-10 items-center justify-center rounded-full lg:hidden"
+          type="button"
+          onClick={() => setOpen((value) => !value)}
+          className="nav-menu-toggle"
           aria-label={open ? "Close menu" : "Open menu"}
           aria-expanded={open}
           aria-controls="mobile-navigation"
         >
-          {open ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
+          {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
       </div>
 
       <AnimatePresence>
         {open && (
-          <motion.div
+          <motion.nav
             id="mobile-navigation"
-            initial={{ opacity: 0, y: -10 }}
+            aria-label="Mobile navigation"
+            initial={{ opacity: 0, y: -8 }}
             animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -10 }}
-            className="glass-strong absolute inset-x-0 top-full mt-2 flex flex-col gap-1 rounded-2xl p-3 lg:hidden"
+            exit={{ opacity: 0, y: -8 }}
+            className="mobile-nav"
           >
-            {links.map((l) => (
+            {links.map(({ href, label }, index) => (
               <a
-                key={l.href}
-                href={l.href}
-                onClick={() => setOpen(false)}
-                className="rounded-xl px-4 py-2.5 text-sm hover:bg-secondary"
+                key={href}
+                href={href}
+                onClick={() => {
+                  setActive(href);
+                  setOpen(false);
+                }}
+                aria-current={active === href ? "location" : undefined}
+                className={active === href ? "nav-link nav-link--active" : "nav-link"}
               >
-                {l.label}
+                <span className="mobile-nav-index">0{index + 1}</span>
+                {label}
               </a>
             ))}
-          </motion.div>
+          </motion.nav>
         )}
       </AnimatePresence>
     </motion.header>

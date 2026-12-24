@@ -2,9 +2,29 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useEffect, useMemo, useRef, useState } from "react";
 import useEmblaCarousel from "embla-carousel-react";
 import {
-  Github, Linkedin, Mail, ExternalLink, GraduationCap, MapPin, Award,
-  Code2, Briefcase, Send, CheckCircle2, Trophy, X, Play, BookOpen, Calendar,
-  ArrowUpRight, ChevronLeft, ChevronRight, Heart, Sparkles, Coffee,
+  Github,
+  Linkedin,
+  Mail,
+  ExternalLink,
+  GraduationCap,
+  MapPin,
+  Award,
+  Code2,
+  Briefcase,
+  Send,
+  CheckCircle2,
+  Trophy,
+  X,
+  Play,
+  BookOpen,
+  Calendar,
+  ArrowUpRight,
+  ChevronLeft,
+  ChevronRight,
+  Heart,
+  Sparkles,
+  Coffee,
+  type LucideIcon,
 } from "lucide-react";
 import { Section } from "./section";
 import { SkillsMarquee } from "./skills-marquee";
@@ -38,7 +58,11 @@ export function About() {
     <Section
       id="about"
       eyebrow="About"
-      title={<>A curious builder shaping <span className="text-gradient">the future web</span></>}
+      title={
+        <>
+          A curious builder shaping <span className="text-gradient">the future web</span>
+        </>
+      }
     >
       <motion.div
         initial={{ opacity: 0, y: 30 }}
@@ -47,23 +71,31 @@ export function About() {
         transition={{ duration: 0.6 }}
         className="glass relative overflow-hidden rounded-3xl p-8 sm:p-12"
       >
-        <div className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full opacity-30 blur-3xl" style={{ background: "var(--gradient-primary)" }} />
-        <p className="font-serif text-2xl italic text-muted-foreground sm:text-3xl">"Design is not just what it looks like — it's how it works."</p>
+        <div
+          className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full opacity-30 blur-3xl"
+          style={{ background: "var(--gradient-primary)" }}
+        />
+        <p className="font-serif text-2xl italic text-muted-foreground sm:text-3xl">
+          "Design is not just what it looks like — it's how it works."
+        </p>
         <p className="mt-6 text-lg leading-relaxed text-foreground/90">
-          I'm <span className="font-semibold text-gradient">Bavinbala B</span>, a passionate Full Stack Developer and third-year
-          B.E. Computer Science student at PSVPEC, Chennai. I turn complex problems into
-          simple, beautiful interfaces — blending engineering rigor with a designer's eye.
+          I'm <span className="font-semibold text-gradient">Bavinbala B</span>, a passionate Full
+          Stack Developer and third-year B.E. Computer Science student at PSVPEC, Chennai. I turn
+          complex problems into simple, beautiful interfaces — blending engineering rigor with a
+          designer's eye.
         </p>
         <p className="mt-4 text-muted-foreground">
-          When I'm not shipping code, I'm sharpening my algorithms on DSA problems,
-          exploring cloud architecture, and studying design systems from Apple, Stripe,
-          Linear, and Vercel.
+          When I'm not shipping code, I'm sharpening my algorithms on DSA problems, exploring cloud
+          architecture, and studying design systems from Apple, Stripe, Linear, and Vercel.
         </p>
         <p className="mt-4 text-muted-foreground">
-          I enjoy working across the stack—from shaping responsive interfaces with
-          React and TypeScript to connecting them with APIs, databases, and cloud
-          services. I focus on making useful, polished experiences and keep learning
-          by turning ideas into practical projects.
+          I enjoy working across the stack—from shaping responsive interfaces with React and
+          TypeScript to connecting them with APIs, databases, and cloud services. I focus on making
+          useful, polished experiences and keep learning by turning ideas into practical projects.
+        </p>
+        <p className="mt-4 text-muted-foreground">
+          Music production is another creative outlet I enjoy, giving me a different way to
+          experiment with rhythm, details, and ideas.
         </p>
         <div className="mt-8">
           <InfoRow icon={MapPin} label="Location" value="Chennai, India" />
@@ -73,10 +105,16 @@ export function About() {
   );
 }
 
-function InfoRow({ icon: Icon, label, value }: { icon: any; label: string; value: string }) {
+function InfoRow({ icon: Icon, label, value }: { icon: LucideIcon; label: string; value: string }) {
   return (
-    <motion.div whileHover={{ y: -3, scale: 1.02 }} className="glass flex items-center gap-3 rounded-2xl px-4 py-3">
-      <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl shadow-glow" style={{ background: "var(--gradient-primary)" }}>
+    <motion.div
+      whileHover={{ y: -3, scale: 1.02 }}
+      className="glass flex items-center gap-3 rounded-2xl px-4 py-3"
+    >
+      <div
+        className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl shadow-glow"
+        style={{ background: "var(--gradient-primary)" }}
+      >
         <Icon className="h-4 w-4 text-primary-foreground" />
       </div>
       <div className="min-w-0">
@@ -130,9 +168,27 @@ export function Education() {
             </thead>
             <tbody>
               {[
-                { level: "B.E. — Computer Science", school: "Prince Shri Venkateshwara Padmavathy Engineering College", location: "Chennai, India", score: "7.63", mark: "CGPA" },
-                { level: "Higher Secondary — 12th", school: "Jeeva Velu International School", location: "Tiruvannamalai", score: "69.4%", mark: "Percentage" },
-                { level: "Secondary — 10th", school: "Jeeva Velu International School", location: "Tiruvannamalai", score: "69.6%", mark: "Percentage" },
+                {
+                  level: "B.E. — Computer Science",
+                  school: "Prince Shri Venkateshwara Padmavathy Engineering College",
+                  location: "Chennai, India",
+                  score: "7.63",
+                  mark: "CGPA",
+                },
+                {
+                  level: "Higher Secondary — 12th",
+                  school: "Jeeva Velu International School",
+                  location: "Tiruvannamalai",
+                  score: "69.4%",
+                  mark: "Percentage",
+                },
+                {
+                  level: "Secondary — 10th",
+                  school: "Jeeva Velu International School",
+                  location: "Tiruvannamalai",
+                  score: "69.6%",
+                  mark: "Percentage",
+                },
               ].map((row, index) => (
                 <motion.tr
                   key={row.level}
@@ -207,8 +263,7 @@ export function Skills() {
 /* ────────── PROJECTS ────────── */
 const projects: Project[] = projectData.map((p) => ({
   ...p,
-  aiDescription:
-    (generatedDescriptions as Record<string, string>)[p.title] || p.aiDescription,
+  aiDescription: (generatedDescriptions as Record<string, string>)[p.title] || p.aiDescription,
 }));
 
 export function Projects() {
@@ -241,12 +296,18 @@ export function Projects() {
     <Section
       id="projects"
       eyebrow="Projects"
-      title={<>Selected <span className="text-gradient">work</span></>}
+      title={
+        <>
+          Selected <span className="text-gradient">work</span>
+        </>
+      }
       subtitle="A closer look at the things I build. Choose a stack, then swipe or use the controls to explore."
     >
       {/* Filter chips */}
       <div className="mb-8 flex flex-wrap items-center gap-2">
-        <span className="font-mono text-[11px] uppercase tracking-widest text-muted-foreground">Filter by:</span>
+        <span className="font-mono text-[11px] uppercase tracking-widest text-muted-foreground">
+          Filter by:
+        </span>
         {allTags.map((t) => (
           <motion.button
             key={t}
@@ -306,8 +367,7 @@ export function Projects() {
         >
           <AnimatePresence initial={false}>
             {slideOffsets.map((offset) => {
-              const projectIndex =
-                (activeIndex + offset + filtered.length * 2) % filtered.length;
+              const projectIndex = (activeIndex + offset + filtered.length * 2) % filtered.length;
               const project = filtered[projectIndex];
               const isActive = offset === 0;
 
@@ -369,7 +429,9 @@ export function Projects() {
                         />
                       ) : (
                         <div className="flex h-full items-center justify-center">
-                          <span className="text-6xl" aria-hidden="true">{project.emoji}</span>
+                          <span className="text-6xl" aria-hidden="true">
+                            {project.emoji}
+                          </span>
                         </div>
                       )}
                       <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/20" />
@@ -406,7 +468,7 @@ export function Projects() {
                         >
                           <Github className="h-3 w-3" /> Source
                         </a>
-                        {project.live && (
+                        {project.live && project.live !== "#" && (
                           <a
                             href={project.live}
                             target="_blank"
@@ -464,13 +526,18 @@ export function Projects() {
               aria-label={`Show project ${index + 1}: ${project.title}`}
               aria-current={index === activeIndex ? "true" : undefined}
               className={`h-2.5 rounded-full transition-all ${
-                index === activeIndex ? "w-8 bg-primary" : "w-2.5 bg-muted-foreground/40 hover:bg-primary/60"
+                index === activeIndex
+                  ? "w-8 bg-primary"
+                  : "w-2.5 bg-muted-foreground/40 hover:bg-primary/60"
               }`}
             />
           ))}
         </div>
 
-        <p aria-live="polite" className="mt-4 text-center font-mono text-[11px] uppercase tracking-[0.18em] text-muted-foreground">
+        <p
+          aria-live="polite"
+          className="mt-4 text-center font-mono text-[11px] uppercase tracking-[0.18em] text-muted-foreground"
+        >
           {activeProject.title} · {activeIndex + 1} / {filtered.length}
           <span className="ml-2 hidden sm:inline">— Swipe or use controls</span>
         </p>
@@ -506,7 +573,9 @@ export function Projects() {
                 return (
                   <>
                     <div className="text-4xl">{p.emoji}</div>
-                    <h3 className="mt-3 font-display text-3xl font-bold tracking-tight">{p.title}</h3>
+                    <h3 className="mt-3 font-display text-3xl font-bold tracking-tight">
+                      {p.title}
+                    </h3>
                     <p className="font-serif italic text-muted-foreground">{p.tagline}</p>
                     <div className="mt-6 space-y-5">
                       <CaseBlock label="Problem" text={p.caseStudy.problem} />
@@ -515,16 +584,32 @@ export function Projects() {
                     </div>
                     <div className="mt-6 flex flex-wrap gap-2">
                       {p.tags.map((t) => (
-                        <span key={t} className="glass rounded-full px-3 py-1 font-mono text-[11px]">{t}</span>
+                        <span
+                          key={t}
+                          className="glass rounded-full px-3 py-1 font-mono text-[11px]"
+                        >
+                          {t}
+                        </span>
                       ))}
                     </div>
                     <div className="mt-6 flex gap-2">
-                      {p.live && (
-                        <a href={p.live} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold text-primary-foreground shadow-glow" style={{ background: "var(--gradient-primary)" }}>
+                      {p.live && p.live !== "#" && (
+                        <a
+                          href={p.live}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold text-primary-foreground shadow-glow"
+                          style={{ background: "var(--gradient-primary)" }}
+                        >
                           <Play className="h-3.5 w-3.5" /> Open Live
                         </a>
                       )}
-                      <a href={p.repo} target="_blank" rel="noreferrer" className="glass inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold">
+                      <a
+                        href={p.repo}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="glass inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold"
+                      >
                         <Github className="h-3.5 w-3.5" /> Source
                       </a>
                     </div>
@@ -549,7 +634,14 @@ function CaseBlock({ label, text }: { label: string; text: string }) {
 }
 
 /* ────────── CERTIFICATIONS ────────── */
-type Cert = { org: string; title: string; blurb: string; href: string; emoji: string; date: string };
+type Cert = {
+  org: string;
+  title: string;
+  blurb: string;
+  href: string;
+  emoji: string;
+  date: string;
+};
 
 const certs: Cert[] = [
   {
@@ -567,7 +659,11 @@ export function Certifications() {
     <Section
       id="certifications"
       eyebrow="Certifications"
-      title={<>Verified <span className="text-gradient">credentials</span></>}
+      title={
+        <>
+          Verified <span className="text-gradient">credentials</span>
+        </>
+      }
       subtitle="Ongoing learning, verified by the platforms that issued them."
     >
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -584,14 +680,22 @@ export function Certifications() {
             whileHover={{ y: -8, rotate: -0.5 }}
             className="glass group relative flex flex-col overflow-hidden rounded-3xl p-6"
           >
-            <div className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full opacity-20 blur-3xl transition-opacity group-hover:opacity-50" style={{ background: "var(--gradient-primary)" }} />
+            <div
+              className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full opacity-20 blur-3xl transition-opacity group-hover:opacity-50"
+              style={{ background: "var(--gradient-primary)" }}
+            />
             <div className="relative flex items-start justify-between">
-              <div className="flex h-14 w-14 items-center justify-center rounded-2xl text-3xl shadow-glow" style={{ background: "var(--gradient-primary)" }}>
+              <div
+                className="flex h-14 w-14 items-center justify-center rounded-2xl text-3xl shadow-glow"
+                style={{ background: "var(--gradient-primary)" }}
+              >
                 {c.emoji}
               </div>
               <CheckCircle2 className="h-5 w-5 text-primary" />
             </div>
-            <p className="mt-5 font-mono text-[11px] uppercase tracking-widest text-muted-foreground">{c.org} • {c.date}</p>
+            <p className="mt-5 font-mono text-[11px] uppercase tracking-widest text-muted-foreground">
+              {c.org} • {c.date}
+            </p>
             <h3 className="mt-1 font-display text-xl font-bold tracking-tight">{c.title}</h3>
             <p className="mt-2 text-sm text-muted-foreground">{c.blurb}</p>
             <span className="mt-6 inline-flex items-center gap-1 text-xs font-semibold text-primary">
@@ -628,7 +732,8 @@ type Post = {
 const posts: Post[] = [
   {
     title: "What is AI? A friendly primer",
-    excerpt: "Kicking off the AI Guidance blog with a clear, no-jargon intro to artificial intelligence — what it is, how it learns, and why it matters.",
+    excerpt:
+      "Kicking off the AI Guidance blog with a clear, no-jargon intro to artificial intelligence — what it is, how it learns, and why it matters.",
     tag: "AI",
     date: "Jun 2026",
     readTime: "5 min",
@@ -646,7 +751,11 @@ export function Blog() {
     <Section
       id="blog"
       eyebrow="Blog"
-      title={<>Notes from the <span className="text-gradient">build log</span></>}
+      title={
+        <>
+          Notes from the <span className="text-gradient">build log</span>
+        </>
+      }
       subtitle="Essays on AI, frontend craft, algorithms, and cloud — written as I learn."
     >
       <div className="relative">
@@ -690,7 +799,8 @@ export function Blog() {
                     <span>{p.readTime} read</span>
                   </div>
                   <span className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary">
-                    Read <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                    Read{" "}
+                    <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </span>
                 </div>
               </motion.a>
@@ -1153,7 +1263,7 @@ export function Experience() {
 
 /* ────────── CONTACT ────────── */
 export function Contact() {
-  const [sent, setSent] = useState(false);
+  const [openingEmail, setOpeningEmail] = useState(false);
   return (
     <Section
       id="contact"
@@ -1172,8 +1282,15 @@ export function Contact() {
           viewport={{ once: true }}
           onSubmit={(e) => {
             e.preventDefault();
-            setSent(true);
-            setTimeout(() => setSent(false), 3000);
+            const formData = new FormData(e.currentTarget);
+            const subject = String(formData.get("subject") ?? "Portfolio enquiry");
+            const name = String(formData.get("name") ?? "");
+            const email = String(formData.get("email") ?? "");
+            const message = String(formData.get("message") ?? "");
+            const body = `From: ${name} (${email})\n\n${message}`;
+            setOpeningEmail(true);
+            window.location.href = `mailto:bavinbala2006@outlook.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            window.setTimeout(() => setOpeningEmail(false), 3000);
           }}
           className="glass space-y-4 rounded-3xl p-8 lg:col-span-3"
         >
@@ -1183,11 +1300,16 @@ export function Contact() {
           </div>
           <Field label="Subject" name="subject" placeholder="What's this about?" />
           <div>
-            <label className="mb-2 block font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
+            <label
+              htmlFor="message"
+              className="mb-2 block font-mono text-[11px] uppercase tracking-wider text-muted-foreground"
+            >
               Message
             </label>
             <textarea
               required
+              id="message"
+              name="message"
               rows={5}
               placeholder="Tell me about your project or opportunity…"
               className="glass w-full rounded-2xl px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-primary"
@@ -1200,13 +1322,13 @@ export function Contact() {
             className="inline-flex w-full items-center justify-center gap-2 rounded-2xl px-6 py-3.5 text-sm font-semibold text-primary-foreground shadow-glow sm:w-auto"
             style={{ background: "var(--gradient-primary)" }}
           >
-            {sent ? (
+            {openingEmail ? (
               <>
-                <CheckCircle2 className="h-4 w-4" /> Message Sent
+                <Send className="h-4 w-4" /> Opening email app
               </>
             ) : (
               <>
-                Send Message <Send className="h-4 w-4" />
+                Open email app <Send className="h-4 w-4" />
               </>
             )}
           </motion.button>
@@ -1258,13 +1380,17 @@ function Field({
 }) {
   return (
     <div>
-      <label className="mb-2 block font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
+      <label
+        htmlFor={name}
+        className="mb-2 block font-mono text-[11px] uppercase tracking-wider text-muted-foreground"
+      >
         {label}
       </label>
       <input
         required
         type={type}
         name={name}
+        id={name}
         placeholder={placeholder}
         className="glass w-full rounded-2xl px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-primary"
       />
