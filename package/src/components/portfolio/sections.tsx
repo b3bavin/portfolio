@@ -65,9 +65,8 @@ export function About() {
           services. I focus on making useful, polished experiences and keep learning
           by turning ideas into practical projects.
         </p>
-        <div className="mt-8 grid gap-3 sm:grid-cols-2">
+        <div className="mt-8">
           <InfoRow icon={MapPin} label="Location" value="Chennai, India" />
-          <InfoRow icon={Code2} label="Focus" value="Full Stack + DSA" />
         </div>
       </motion.div>
     </Section>
@@ -101,131 +100,88 @@ export function Education() {
       }
       subtitle="Building a strong foundation in computer science while applying it through practical projects."
     >
-      <div className="mx-auto grid max-w-5xl gap-6">
-        <motion.article
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.25 }}
-          transition={{ duration: 0.55 }}
-          whileHover={{ y: -4 }}
-          className="glass relative overflow-hidden rounded-3xl p-6 shadow-elevate sm:p-8 lg:p-10"
-        >
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0 opacity-25"
-            style={{ background: "var(--gradient-hero)" }}
-          />
-          <div className="relative grid gap-8 lg:grid-cols-[minmax(0,1fr)_12rem] lg:items-center">
-            <div className="flex gap-4 sm:gap-6">
-              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl text-primary-foreground shadow-glow sm:h-16 sm:w-16" style={{ background: "var(--gradient-primary)" }}>
-                <GraduationCap className="h-7 w-7 sm:h-8 sm:w-8" />
-              </div>
-              <div>
-                <span className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
-                  Bachelor of Engineering
-                </span>
-                <h3 className="mt-2 font-display text-2xl font-bold sm:text-3xl">
-                  Computer Science and Engineering
-                </h3>
-                <p className="mt-2 text-base font-medium text-foreground/90">
-                  Prince Shri Venkateshwara Padmavathy Engineering College
-                </p>
-                <p className="mt-3 text-sm text-muted-foreground">
-                  Third-year undergraduate · Chennai, India
-                </p>
-              </div>
-            </div>
-            <div className="glass-strong rounded-2xl px-5 py-5 text-center">
-              <Award className="mx-auto h-5 w-5 text-primary" />
-              <p className="mt-2 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
-                CGPA
-              </p>
-              <p className="mt-1 font-display text-3xl font-bold text-gradient">
-                7.63
-              </p>
-              <p className="text-sm text-muted-foreground">out of 10</p>
-            </div>
-          </div>
-        </motion.article>
+      <motion.div
+        initial={{ opacity: 0, y: 24 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: 0.2 }}
+        transition={{ duration: 0.55 }}
+        className="glass relative mx-auto max-w-5xl overflow-hidden rounded-3xl shadow-elevate"
+      >
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 opacity-20"
+          style={{ background: "var(--gradient-hero)" }}
+        />
 
-        <motion.article
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.25 }}
-          transition={{ duration: 0.55, delay: 0.08 }}
-          whileHover={{ y: -4 }}
-          className="glass relative overflow-hidden rounded-3xl p-6 shadow-elevate sm:p-8"
-        >
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0 opacity-25"
-            style={{ background: "var(--gradient-hero)" }}
-          />
-          <div className="relative grid gap-6 sm:grid-cols-[minmax(0,1fr)_10rem] sm:items-center">
-            <div className="flex gap-4 sm:gap-6">
-              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl text-primary-foreground shadow-glow" style={{ background: "var(--gradient-primary)" }}>
-                <GraduationCap className="h-7 w-7" />
-              </div>
-              <div>
-                <span className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
-                  Higher Secondary — 12th
-                </span>
-                <h3 className="mt-2 font-display text-2xl font-bold">
-                  Jeeva Velu International School, Tiruvannamalai
-                </h3>
-              </div>
-            </div>
-            <div className="glass-strong rounded-2xl px-5 py-5 text-center">
-              <Award className="mx-auto h-5 w-5 text-primary" />
-              <p className="mt-2 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
-                Percentage
-              </p>
-              <p className="mt-1 font-display text-3xl font-bold text-gradient">
-                69.4%
-              </p>
-            </div>
-          </div>
-        </motion.article>
-
-        <motion.article
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.25 }}
-          transition={{ duration: 0.55, delay: 0.16 }}
-          whileHover={{ y: -4 }}
-          className="glass relative overflow-hidden rounded-3xl p-6 shadow-elevate sm:p-8"
-        >
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0 opacity-25"
-            style={{ background: "var(--gradient-hero)" }}
-          />
-          <div className="relative grid gap-6 sm:grid-cols-[minmax(0,1fr)_10rem] sm:items-center">
-            <div className="flex gap-4 sm:gap-6">
-              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl text-primary-foreground shadow-glow" style={{ background: "var(--gradient-primary)" }}>
-                <GraduationCap className="h-7 w-7" />
-              </div>
-              <div>
-                <span className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
-                  Secondary — 10th
-                </span>
-                <h3 className="mt-2 font-display text-2xl font-bold">
-                  Jeeva Velu International School, Tiruvannamalai
-                </h3>
-              </div>
-            </div>
-            <div className="glass-strong rounded-2xl px-5 py-5 text-center">
-              <Award className="mx-auto h-5 w-5 text-primary" />
-              <p className="mt-2 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
-                Percentage
-              </p>
-              <p className="mt-1 font-display text-3xl font-bold text-gradient">
-                69.6%
-              </p>
-            </div>
-          </div>
-        </motion.article>
-      </div>
+        <div className="relative overflow-x-auto">
+          <table className="w-full min-w-[680px] border-collapse text-left">
+            <thead>
+              <tr className="border-b border-border/60 bg-background/20">
+                <th className="px-6 py-4 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground sm:px-8">
+                  Qualification
+                </th>
+                <th className="px-6 py-4 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground sm:px-8">
+                  Institution
+                </th>
+                <th className="px-6 py-4 text-right text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground sm:px-8">
+                  Score
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                { level: "B.E. — Computer Science", school: "Prince Shri Venkateshwara Padmavathy Engineering College", location: "Chennai, India", score: "7.63", mark: "CGPA" },
+                { level: "Higher Secondary — 12th", school: "Jeeva Velu International School", location: "Tiruvannamalai", score: "69.4%", mark: "Percentage" },
+                { level: "Secondary — 10th", school: "Jeeva Velu International School", location: "Tiruvannamalai", score: "69.6%", mark: "Percentage" },
+              ].map((row, index) => (
+                <motion.tr
+                  key={row.level}
+                  initial={{ opacity: 0, x: -18 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true, amount: 0.5 }}
+                  transition={{ duration: 0.45, delay: 0.1 + index * 0.08 }}
+                  whileHover={{ backgroundColor: "rgba(255,255,255,0.055)" }}
+                  className="group border-b border-border/40 last:border-b-0"
+                >
+                  <td className="px-6 py-5 sm:px-8">
+                    <div className="flex items-center gap-3">
+                      <motion.div
+                        whileHover={{ rotate: -8, scale: 1.08 }}
+                        className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-primary-foreground shadow-glow"
+                        style={{ background: "var(--gradient-primary)" }}
+                      >
+                        <GraduationCap className="h-5 w-5" />
+                      </motion.div>
+                      <span className="font-semibold text-foreground">{row.level}</span>
+                    </div>
+                  </td>
+                  <td className="px-6 py-5 sm:px-8">
+                    <p className="font-medium">{row.school}</p>
+                    <p className="mt-1 flex items-center gap-1 text-sm text-muted-foreground">
+                      <MapPin className="h-3.5 w-3.5" />
+                      {row.location}
+                    </p>
+                  </td>
+                  <td className="px-6 py-5 text-right sm:px-8">
+                    <motion.div
+                      whileHover={{ scale: 1.08 }}
+                      className="inline-flex min-w-24 flex-col items-center rounded-2xl px-4 py-3"
+                      style={{ background: "var(--gradient-primary)" }}
+                    >
+                      <span className="text-xs font-semibold uppercase tracking-wider text-primary-foreground/80">
+                        {row.mark}
+                      </span>
+                      <span className="mt-0.5 font-display text-xl font-bold text-primary-foreground">
+                        {row.score}
+                      </span>
+                    </motion.div>
+                  </td>
+                </motion.tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </motion.div>
     </Section>
   );
 }
