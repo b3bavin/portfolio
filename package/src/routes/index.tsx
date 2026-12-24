@@ -3,7 +3,7 @@ import { Nav } from "@/components/portfolio/nav";
 import { LoadingScreen } from "@/components/portfolio/loading-screen";
 import { Hero } from "@/components/portfolio/hero";
 import {
-  About, Skills, Projects, Blog, Certifications, CodingProfiles, Experience, Contact, Footer,
+  About, Education, Skills, Projects, Blog, Certifications, CodingProfiles, Experience, Contact, Footer,
 } from "@/components/portfolio/sections";
 
 export const Route = createFileRoute("/")({
@@ -128,6 +128,7 @@ function Index() {
       <main>
         <Hero />
         <About />
+        <Education />
         <Skills />
         <Projects />
         <Blog />

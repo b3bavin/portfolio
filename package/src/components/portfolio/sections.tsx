@@ -65,9 +65,7 @@ export function About() {
           services. I focus on making useful, polished experiences and keep learning
           by turning ideas into practical projects.
         </p>
-        <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          <InfoRow icon={GraduationCap} label="Education" value="B.E. CSE, PSVPEC" />
-          <InfoRow icon={Award} label="CGPA" value="7.63 / 10" />
+        <div className="mt-8 grid gap-3 sm:grid-cols-2">
           <InfoRow icon={MapPin} label="Location" value="Chennai, India" />
           <InfoRow icon={Code2} label="Focus" value="Full Stack + DSA" />
         </div>
@@ -87,6 +85,68 @@ function InfoRow({ icon: Icon, label, value }: { icon: any; label: string; value
         <p className="truncate text-sm font-semibold">{value}</p>
       </div>
     </motion.div>
+  );
+}
+
+/* ────────── EDUCATION ────────── */
+export function Education() {
+  return (
+    <Section
+      id="education"
+      eyebrow="Education"
+      title={
+        <>
+          My <span className="text-gradient">academic journey</span>
+        </>
+      }
+      subtitle="Building a strong foundation in computer science while applying it through practical projects."
+    >
+      <motion.article
+        initial={{ opacity: 0, y: 24 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: 0.25 }}
+        transition={{ duration: 0.55 }}
+        whileHover={{ y: -4 }}
+        className="glass relative mx-auto max-w-5xl overflow-hidden rounded-3xl p-6 shadow-elevate sm:p-8 lg:p-10"
+      >
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 opacity-25"
+          style={{ background: "var(--gradient-hero)" }}
+        />
+        <div className="relative grid gap-8 lg:grid-cols-[minmax(0,1fr)_12rem] lg:items-center">
+          <div className="flex gap-4 sm:gap-6">
+            <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl text-primary-foreground shadow-glow sm:h-16 sm:w-16" style={{ background: "var(--gradient-primary)" }}>
+              <GraduationCap className="h-7 w-7 sm:h-8 sm:w-8" />
+            </div>
+            <div>
+              <span className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
+                Bachelor of Engineering
+              </span>
+              <h3 className="mt-2 font-display text-2xl font-bold sm:text-3xl">
+                Computer Science and Engineering
+              </h3>
+              <p className="mt-2 text-base font-medium text-foreground/90">
+                Prince Shri Venkateshwara Padmavathy Engineering College
+              </p>
+              <p className="mt-3 text-sm text-muted-foreground">
+                Third-year undergraduate · Chennai, India
+              </p>
+            </div>
+          </div>
+          <div className="glass-strong rounded-2xl px-5 py-5 text-center">
+            <Award className="mx-auto h-5 w-5 text-primary" />
+            <p className="mt-2 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+              CGPA
+            </p>
+            <p className="mt-1 font-display text-3xl font-bold text-gradient">
+              7.63
+            </p>
+            <p className="text-sm text-muted-foreground">out of 10</p>
+          </div>
+        </div>
+      </motion.article>
+    </Section>
   );
 }
 
